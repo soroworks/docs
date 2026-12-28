@@ -6,7 +6,7 @@ SoroWorks is a suite of three complementary open-source tools, written in Go, th
 
 ## The three tools
 
-- **[SoroForge](soroforge/README.md)** — deployment and lifecycle management. Deploy contracts, upgrade them, and track which version is live on which network, with a recorded history.
+- **[SoroForge](soroforge/README.md)** — deployment history and `git blame` for contracts. Deploy and upgrade contracts, track which version is live, and find out who changed one. [Try the demo](soroforge/demo.md).
 - **[SoroProbe](soroprobe/README.md)** — simulation and health checking. Dry-run contract calls before they run, see results and resource costs, and check that a contract's state is healthy.
 - **[SoroVault](sorovault/README.md)** — interface discovery. Fetch a deployed contract's interface spec, decode it, and serve it as a searchable ABI registry.
 

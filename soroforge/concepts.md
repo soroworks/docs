@@ -15,6 +15,8 @@ Because both are recorded, `soroforge history <contract>` shows the full lineage
 
 `soroforge status` fetches the contract's current on-chain WASM hash and compares it to what SoroForge believes is live. A mismatch — "drift" — means something changed outside SoroForge (a manual upgrade, a different tool, a different operator). Catching drift early is how you keep your tracked history trustworthy.
 
+`soroforge blame` goes further: it names the transaction that made the change, and finds code that was swapped and then swapped back. See [Find out who changed a contract](blame.md).
+
 ## Dry-run
 
 Every state-changing action can be assembled without being submitted. Dry-run builds the exact transaction SoroForge would send and shows it to you, so nothing signs or spends until you've confirmed it's what you intended. This is the safety rail for mainnet operations.
