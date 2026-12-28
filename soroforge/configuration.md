@@ -35,7 +35,7 @@ When a network names a [SoroVault](../sorovault/README.md) registry, every **con
 
 | Variable | Description |
 |---|---|
-| `DATABASE_URL` | Postgres connection string for the deployment history. Required except for `deploy --dry-run`. |
+| `DATABASE_URL` | Deployment history: `sqlite://soroforge.db` for a local file, or `postgres://...` for a team. Required except for `deploy --dry-run`. |
 | `SOROFORGE_SECRET_KEY` | Deployer secret seed (`S...`). |
 | `SOROFORGE_KEYSTORE_PATH` | Path to a file containing only the seed. The environment variable wins if both are set. |
 | `SOROFORGE_API_TOKEN` | Bearer token for `serve`; the server refuses to start without one (minimum 16 characters). |

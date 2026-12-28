@@ -7,7 +7,10 @@
 ## SoroForge — deploy
 
 * [Overview](soroforge/README.md)
+* [One-command demo](soroforge/demo.md)
 * [Quickstart](soroforge/quickstart.md)
+* [Find out who changed a contract](soroforge/blame.md)
+* [Monitor contracts in CI](soroforge/monitoring.md)
 * [Configuration](soroforge/configuration.md)
 * [Concepts](soroforge/concepts.md)
 * [CLI & API reference](soroforge/reference.md)
